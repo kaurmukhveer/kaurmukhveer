@@ -4,7 +4,7 @@ Computer Science graduate (University of Ottawa, 2026) based in Ottawa. I build 
 
 I'm looking for roles in **software development, QA / test automation, and technical systems**.
 
-🌐 [Front-end portfolio](https://mukhveer-portfolio.vercel.app/) · 📫 [LinkedIn](https://www.linkedin.com/in/mukhveerkaur/) · 📍 Ottawa, ON
+🌐 [Full portfolio](https://kaurmukhveer.github.io/mukhveer-kaur-portfolio/) · 🖥️ [Front-end projects](https://mukhveer-portfolio.vercel.app/) · 📫 [LinkedIn](https://linkedin.com/in/mukhveerkaur) · 📍 Ottawa, ON
 
 ---
 
