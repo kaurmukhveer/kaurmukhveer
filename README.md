@@ -13,7 +13,7 @@ I'm looking for roles in **software development, QA / test automation, and techn
 | Area | Tools |
 |---|---|
 | **Languages** | Python, JavaScript, Java, SQL |
-| **Testing & CI** | pytest, Jest (mocks, Supertest), GitHub Actions, Bash smoke tests, manual & functional testing |
+| **Testing & CI** | pytest, Jest, Supertest (API tests), GitHub Actions, Bash smoke test in CI, manual & functional testing |
 | **Backend** | Node.js, Express.js, REST APIs, JWT auth, role-based access control, RabbitMQ |
 | **Data** | PostgreSQL, Supabase, SQLite, pandas, scikit-learn |
 | **Frontend** | React, React Router, Bootstrap, HTML/CSS |
@@ -22,6 +22,15 @@ I'm looking for roles in **software development, QA / test automation, and techn
 ---
 
 ## 🚀 Featured Projects
+
+### [Test-Failure Triage Assistant](https://github.com/kaurmukhveer/test-failure-triage-rag)
+`Python` `Gemini API` `numpy` `pytest` `GitHub Actions`
+
+A command-line tool that reads a failing test's log, finds the closest known-issue notes with embeddings and cosine similarity, and asks an LLM for a diagnosis that may cite only those notes. If nothing matches, it says so instead of guessing.
+- Safeguards: treats log text as untrusted input and removes any citation that was not among the retrieved notes
+- 20 offline **pytest** tests with a fake embedder and fake model, run in **GitHub Actions** on Python 3.11 and 3.12
+- Evaluation script: 13/13 triage accuracy on a small set of synthetic labelled logs (synthetic data, not production accuracy)
+- Built with AI-assisted coding; I set up, ran, debugged and verified each step
 
 ### [Order Events: Messaging System with Automated Test Suite](https://github.com/kaurmukhveer/rabbitmq-order-events)
 `Python` `pytest` `Jest` `GitHub Actions` `Docker` `RabbitMQ` `Node.js` `SQLite`
@@ -55,15 +64,15 @@ A front-end prototype built by a 7-member team across two universities with 5+ c
 
 ### Academic team projects
 - [**Software Requirements Engineering**](https://github.com/kaurmukhveer/software-requirements-engineering-project): stakeholder analysis, user stories, UML, requirements specification
-- [**Hotel Booking: Relational Design**](https://github.com/kaurmukhveer/hotel-booking-relational-design) and [**Legacy Prototype**](https://github.com/kaurmukhveer/hotel-booking-legacy-prototype): ER modelling and a Java/Spring Boot booking prototype
+- [**Hotel Booking: Relational Design**](https://github.com/kaurmukhveer/hotel-booking-relational-design) and [**Legacy Prototype**](https://github.com/kaurmukhveer/hotel-booking-legacy-prototype): ER modelling and a partially completed Java/Spring Boot booking prototype (team project)
 
 ---
 
 ## 💼 Background
 
-- **Computer Technician Support**, University of Ottawa (2022–2026): network and system troubleshooting, SCCM/PXE workstation deployment across 8+ labs, Active Directory administration for 2,000+ users
-- **Electronic Technician**, Star Navigation Systems (2020–2022): functional testing and hardware/software verification of aerospace electronics against acceptance criteria, root-cause analysis, test fixtures
-- **Education:** B.Sc. Honours Computer Science, University of Ottawa · Electronics Engineering Technician Diploma, Sheridan College
+- **Information Technology Support Technician**, Faculty of Science, University of Ottawa (2022–2026): supported 2,000+ faculty, staff and researchers through TOPdesk tickets; deployed 100+ workstations across 8+ labs with SCCM and PXE imaging; placed computers in the correct Active Directory containers and logged every configuration
+- **Electronic Technician**, Star Navigation Systems Group Ltd. (2020–2022): functional testing and hardware/software verification of aerospace electronics against acceptance criteria, root-cause analysis, test fixtures
+- **Education:** Honours B.Sc. Computer Science, University of Ottawa (October 2026, Dean's Honour List Winter 2026) · Electronics Engineering Technician Diploma, Sheridan College
 
 ---
 
