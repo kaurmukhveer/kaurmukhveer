@@ -73,6 +73,6 @@ A front-end prototype built by a 7-member team across two universities with 5+ c
 
 ## 📚 Currently learning
 
-- Expanding test automation: API testing with pytest + `requests`, test reporting
-- Optical networking fundamentals (DWDM, pluggable optics)
-- Deeper Python and Java
+- Cloud fundamentals (Microsoft Azure) as a starting point toward cloud and DevOps
+- Linux and Bash scripting
+- Networking refresh: OSI model, TCP/IP, DNS, HTTP
